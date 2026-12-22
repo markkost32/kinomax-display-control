@@ -869,7 +869,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cinema_4",
+      "name": "Нижний Новгород",
+      "city": "Нижний Новгород",
+      "subnet": "192.168.155",
+      "adb_watchdog": false,
+      "zones": [
+        {
+          "id": "zone_1",
+          "name": "Зона Фойе",
+          "description": "Расписание",
+          "photo": null,
+          "subzones": [
+            {
+              "id": "subzone_1",
+              "name": "Плазмы расписания",
+              "photo": null,
+              "devices": []
+            }
+          ]
+        },
+        {
+          "id": "zone_1797927559777",
+          "name": "Новая зона 2",
+          "description": "",
+          "photo": null,
+          "subzones": [
+            {
+              "id": "subzone_1797927559777",
+              "name": "Подзона 1",
+              "photo": null,
+              "devices": []
+            }
+          ]
+        }
+      ]
     }
   ],
-  "sync_updated_at": 1797502765.852773
+  "sync_updated_at": 1797927590.602277
 }
